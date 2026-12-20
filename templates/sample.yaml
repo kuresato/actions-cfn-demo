@@ -32,6 +32,8 @@ Resources:
           Value: actions-cfn-demo
         - Key: CfnLintVerification
           Value: fixed
+        - Key: FinalCycle
+          Value: verified
 
 Outputs:
   BucketName:
