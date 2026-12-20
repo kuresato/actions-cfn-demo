@@ -1,0 +1,27 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Description: PR差分限定cfn-lint検証用のSQSキューサンプル
+
+Parameters:
+  QueueName:
+    Type: String
+    Default: actions-cfn-demo-verification
+
+Resources:
+  VerificationQueue:
+    Type: AWS::SQS::Queue
+    Properties:
+      QueueName: !Ref QueueName
+      SqsManagedSseEnabled: true
+      Tags:
+        - Key: Environment
+          Value: dev
+        - Key: ManagedBy
+          Value: CloudFormation
+
+Outputs:
+  QueueUrl:
+    Description: 作成されたSQSキューのURL
+    Value: !Ref VerificationQueue
+  QueueArn:
+    Description: 作成されたSQSキューのARN
+    Value: !GetAtt VerificationQueue.Arn
