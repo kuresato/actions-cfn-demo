@@ -1,0 +1,18 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Description: developブランチへのPRとマージを検証するSNSトピック
+
+Resources:
+  VerificationTopic:
+    Type: AWS::SNS::Topic
+    Properties:
+      TopicName: actions-cfn-demo-develop-verification
+      Tags:
+        - Key: Environment
+          Value: dev
+        - Key: ManagedBy
+          Value: CloudFormation
+
+Outputs:
+  TopicArn:
+    Description: 作成されたSNSトピックのARN
+    Value: !Ref VerificationTopic
