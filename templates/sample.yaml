@@ -25,7 +25,7 @@ Resources:
         RestrictPublicBuckets: true
       Tags:
         - Key: Environment
-          Value: !Ref Environment
+          Value: !Ref MissingEnvironmentParameter
         - Key: ManagedBy
           Value: CloudFormation
         - Key: Owner
