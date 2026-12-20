@@ -30,6 +30,8 @@ Resources:
           Value: CloudFormation
         - Key: Owner
           Value: actions-cfn-demo
+        - Key: CfnLintVerification
+          Value: fixed
 
 Outputs:
   BucketName:
