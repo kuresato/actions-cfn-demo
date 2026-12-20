@@ -1,7 +1,9 @@
 name: CloudFormation lint
 
 on:
-  pull_request:
+  push:
+    branches:
+      - develop
     paths:
       - "templates/**"
       - ".github/workflows/cfn-lint.yml"
