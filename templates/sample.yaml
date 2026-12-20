@@ -28,6 +28,8 @@ Resources:
           Value: !Ref Environment
         - Key: ManagedBy
           Value: CloudFormation
+        - Key: Owner
+          Value: actions-cfn-demo
 
 Outputs:
   BucketName:
