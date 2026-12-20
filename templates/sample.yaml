@@ -25,13 +25,15 @@ Resources:
         RestrictPublicBuckets: true
       Tags:
         - Key: Environment
-          Value: !Ref MissingCycleParameter
+          Value: !Ref Environment
         - Key: ManagedBy
           Value: CloudFormation
         - Key: Owner
           Value: actions-cfn-demo
         - Key: CfnLintVerification
           Value: fixed
+        - Key: FinalCycle
+          Value: verified
 
 Outputs:
   BucketName:
